@@ -1,6 +1,10 @@
-Welcome to the PatchAutomation wiki!
+Welcome to the **PatchAutomation** wiki!
 
 - [PatchAutomation Toolkit Documentation and Guides](https://github.com/Protirus/patchautomation/wiki/PatchAutomation-Toolkit---Documentation-and-Guides)
+
+- [PatchAutomation Automated patching with Full Test Life cycle](https://github.com/Protirus/patchautomation/wiki/PatchAutomation---Automated-patching-with-Full-Test-Life-cycle)
+
+## Builds
 
 - [PatchAutomation and ZeroDayPatch builds for 8.5](https://github.com/Protirus/patchautomation/wiki/PatchAutomation-and-ZeroDayPatch-builds-for-8.5)
 
