@@ -1,4 +1,4 @@
-Welcome to the **PatchAutomation** wiki!
+Welcome to the ![Band Aid Protirus](https://raw.githubusercontent.com/Protirus/patchautomation/master/band_aid_Protirus.ico) **PatchAutomation** ![Band Aid Symantec](https://raw.githubusercontent.com/Protirus/patchautomation/master/band_aid_Symantec.ico) wiki!
 
 - [PatchAutomation Toolkit Documentation and Guides](https://github.com/Protirus/patchautomation/wiki/PatchAutomation-Toolkit---Documentation-and-Guides)
 
